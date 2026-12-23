@@ -46,6 +46,19 @@ export const SITES = [
     },
   },
   {
+    key: "mahjong-calculator",
+    name: "Mahjong Calculator",
+    url: "../../mahjong-calculator/",
+    note: "Works without signing in. Signing in syncs each person's own games and photos.",
+    lists: [{ field: "emails", label: "Allowed to sync", allow: true }],
+    config: {
+      apiKey: "AIzaSyBnPujwtAvOAgECs2BM3lR-reJF3TILQWM",
+      authDomain: "mahjong-calc-2a36da.firebaseapp.com",
+      projectId: "mahjong-calc-2a36da",
+      appId: "1:872683696405:web:8fe48bee9139716cfff91c",
+    },
+  },
+  {
     key: "notes",
     name: "Notes",
     url: "../../notes/",
